@@ -32,9 +32,9 @@ We are building an open-source ecosystem incubated directly with ImagineArt engi
 | **Idea Incubator** | Pitch new open-source repo ideas in Discord and build them with ImagineArt architecture &amp; launch backing |
 
 **Start in 30 Seconds:**
-1. **Verify Once on Web:** Sign in with GitHub at **[oss.imagine.art/verify](https://oss.imagine.art/verify)** and star all ImagineArt repositories to unlock your **`Verified Builder`** badge, **+50 pts**, personal **referral link**, and live profile.
+1. **Verify Once on Web:** Sign in with GitHub at **[oss.imagine.art/verify](https://oss.imagine.art/verify)** to unlock your **`Verified Builder`** badge, **+50 pts**, personal **referral link**, and live profile.
 2. **Join Discord:** Jump into `#oss-start-here` on the official 10,000+ member **[ImagineArt Discord](https://discord.gg/ETFn9MzWvG)** to sync your contributor roles and claim rewards.
-3. **Follow &amp; Ship:** Follow **[github.com/imagine-art](https://github.com/imagine-art)**, [browse open issues](https://github.com/search?q=org%3Aimagine-art+is%3Aissue+is%3Aopen&type=issues), or pitch a new project in `#idea-incubator`.
+3. **Browse &amp; Ship:** [Browse open issues](https://github.com/search?q=org%3Aimagine-art+is%3Aissue+is%3Aopen&type=issues) across **[github.com/imagine-art](https://github.com/imagine-art)**, ship a PR, or pitch a new project in `#idea-incubator`.
 
 ---
 
