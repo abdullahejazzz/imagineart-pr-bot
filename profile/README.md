@@ -14,8 +14,20 @@
 
 <p align="center">
   <strong><a href="https://www.imagine.art">ImagineArt</a> builds open-source tools for AI image generation, video creation, audio editing and creative automation.</strong><br />
-  Build with our APIs, SDKs, CLI and MCP server for Claude, Codex and Cursor.
+  Build with our open creative studios, APIs, SDKs, CLI and MCP server for Claude, Codex and Cursor.
 </p>
+
+---
+
+## Free, Open-Source AI Creative Platforms
+
+| Project | What It Replaces | Run It Your Way | Status |
+| :--- | :--- | :--- | :--- |
+| **[CreativeWorkshop-for-Agents](https://github.com/imagine-art/CreativeWorkshop-for-Agents)** | 200+ offline creative tools for Claude, Codex & AI agents (MCP + CLI) | Free, offline on your computer | Live |
+| **[OpenHeyGen](https://github.com/imagine-art/OpenHeyGen)** | Free, open-source alternative to HeyGen (AI avatars, Video Agent, studio editor, captions & translation) | Browser, local computer, or any API key | **Live now** ([Try Free Studio](https://imagine-art.github.io/OpenHeyGen/)) |
+| **[OpenHiggsfield](https://github.com/imagine-art/OpenHiggsfield)** | Free, open-source alternative to Higgsfield AI (Cinema Studio, 50+ camera moves, Character ID, multi-shot & lip-sync) | Your own GPU or any video API key | Building v1 |
+| **[OpenKrea](https://github.com/imagine-art/OpenKrea)** | Free, open-source alternative to Krea AI (Realtime Canvas, 4K Enhancer, LoRA training, video & 3D) | Your own GPU or any API key | Building v1 |
+| **[OpenFal](https://github.com/imagine-art/OpenFal)** | Free, open-source alternative to fal.ai (unified image, video, audio & 3D AI media API, queues & workflows) | Your own GPUs or any cloud API key | Building v1 |
 
 ---
 
