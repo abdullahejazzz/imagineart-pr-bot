@@ -79,11 +79,16 @@ REAL_ASSERT_RE = re.compile(
     re.IGNORECASE,
 )
 
-def is_substantive_line(line):
+# Elsewhere "#" starts code: private members in JS/TS, #include in C, #[derive] in Rust.
+HASH_COMMENTS = (".py", ".sh", ".rb")
+
+def is_substantive_line(line, path):
     s = line.strip()
     if not s:
         return False
-    if s.startswith(("#", "//", "/*", "*/", "*")) or s in ('"""', "'''", "{", "}", "(", ")", "[", "]"):
+    if s.startswith("#") and (s.startswith("#!/") or path.lower().endswith(HASH_COMMENTS)):
+        return False
+    if s.startswith(("//", "/*", "*/", "*")) or s in ('"""', "'''", "{", "}", "(", ")", "[", "]"):
         return False
     return True
 
@@ -99,7 +104,7 @@ def analyze_patch(file_obj, is_test_file):
             continue
         if raw.startswith("+"):
             content = raw[1:]
-            if not is_substantive_line(content):
+            if not is_substantive_line(content, file_obj["filename"]):
                 continue
             if is_test_file:
                 if TAUTOLOGY_RE.match(content.strip()):
@@ -108,7 +113,7 @@ def analyze_patch(file_obj, is_test_file):
                     has_real_assert = True
             real_add += 1
         elif raw.startswith("-"):
-            if is_substantive_line(raw[1:]):
+            if is_substantive_line(raw[1:], file_obj["filename"]):
                 real_del += 1
     return real_add, real_add + real_del, has_real_assert
 
